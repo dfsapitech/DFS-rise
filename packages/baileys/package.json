@@ -1,0 +1,14 @@
+{
+  "name": "@dfs/baileys",
+  "version": "0.1.0",
+  "description": "Adapter for existing Baileys sockets",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "import": "./src/index.js" }
+  },
+  "peerDependencies": { "@whiskeysockets/baileys": ">=6" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
